@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+	
+	<!-- Descripciones de uso de permisos para App Store -->
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Esta aplicación necesita acceso a la galería de fotos para guardar reportes médicos en formato PDF.</string>
+	
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Esta aplicación necesita acceso a documentos para guardar y compartir reportes médicos.</string>
+	
+	<key>NSAppleMusicUsageDescription</key>
+	<string>Esta aplicación no utiliza Apple Music.</string>
+	
+	<!-- Configuración de orientación -->
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+	</array>
+	
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	
+	<!-- Configuración de la aplicación -->
+	<key>CFBundleDisplayName</key>
+	<string>DosVidas</string>
+	
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	
+	<!-- Google Sign-In Configuration -->
+	<key>GIDClientID</key>
+	<string>223809342576-kc75onucqk7dvqhvnm2i4ocmc2tkcq8n.apps.googleusercontent.com</string>
+	
+	<!-- URL Schemes para Sign in with Apple y Google -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<!-- Sign in with Apple -->
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>Dr-Jorge-Vasquez.Calculadora-riesgo-aborto</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>calculadora-riesgo-aborto</string>
+			</array>
+		</dict>
+		<!-- Google Sign-In -->
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>GoogleSignIn</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.223809342576-kc75onucqk7dvqhvnm2i4ocmc2tkcq8n</string>
+			</array>
+		</dict>
+		            <!-- Facebook Login -->
+            <dict>
+                <key>CFBundleURLName</key>
+                <string>FacebookLogin</string>
+                <key>CFBundleURLSchemes</key>
+                <array>
+                    <string>fb1521927212305417</string>
+                </array>
+            </dict>
+        </array>
+        
+        <!-- Facebook Configuration -->
+        <key>FacebookAppID</key>
+        <string>1521927212305417</string>
+        <key>FacebookClientToken</key>
+        <string>d14c96e759562fabcb4c7b37ce8a4fca</string>
+	<key>FacebookDisplayName</key>
+	<string>DosVidas</string>
+	
+	<!-- LSApplicationQueriesSchemes for Facebook -->
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>fbapi</string>
+		<string>fb-messenger-share-api</string>
+		<string>fbauth2</string>
+		<string>fbshareextension</string>
+	</array>
+</dict>
+</plist>

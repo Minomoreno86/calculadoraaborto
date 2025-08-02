@@ -1,0 +1,31 @@
+{
+    "folders": [
+        {
+            "name": "Calculadora riesgo aborto",
+            "path": "./Calculadora riesgo aborto"
+        }
+    ],
+    "settings": {
+        "swift.path": "/usr/bin/swift",
+        "sourcekit-lsp.serverPath": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/sourcekit-lsp",
+        "swift.diagnostics": true,
+        "swift.backgroundIndexing": true,
+        "sourcekit-lsp.trace.server": "verbose",
+        "sourcekit-lsp.serverArguments": [
+            "-Xswiftc", "-sdk",
+            "-Xswiftc", "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk",
+            "-Xswiftc", "-target", 
+            "-Xswiftc", "arm64-apple-ios18.5-simulator",
+            "-Xswiftc", "-I",
+            "-Xswiftc", "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/System/Library/Frameworks"
+        ],
+        "files.associations": {
+            "*.swift": "swift"
+        }
+    },
+    "extensions": {
+        "recommendations": [
+            "sswg.swift-lang"
+        ]
+    }
+}

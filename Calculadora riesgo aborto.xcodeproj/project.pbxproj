@@ -1,0 +1,638 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7BF8ED8A2E3D028E00AD00A3 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 7BF8ED892E3D028E00AD00A3 /* GoogleSignIn */; };
+		7BF8ED8C2E3D028E00AD00A3 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 7BF8ED8B2E3D028E00AD00A3 /* GoogleSignInSwift */; };
+		7BF8ED9F2E3DEAF200AD00A3 /* FacebookCore in Frameworks */ = {isa = PBXBuildFile; productRef = 7BF8ED9E2E3DEAF200AD00A3 /* FacebookCore */; };
+		7BF8EDA32E3DEAF200AD00A3 /* FacebookLogin in Frameworks */ = {isa = PBXBuildFile; productRef = 7BF8EDA22E3DEAF200AD00A3 /* FacebookLogin */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7BF8ED3C2E3B2D5C00AD00A3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7BF8ED222E3B2D5A00AD00A3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7BF8ED292E3B2D5A00AD00A3;
+			remoteInfo = "Calculadora riesgo aborto";
+		};
+		7BF8ED462E3B2D5C00AD00A3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7BF8ED222E3B2D5A00AD00A3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7BF8ED292E3B2D5A00AD00A3;
+			remoteInfo = "Calculadora riesgo aborto";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		7BF8ED2A2E3B2D5A00AD00A3 /* Calculadora riesgo aborto.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Calculadora riesgo aborto.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7BF8ED3B2E3B2D5C00AD00A3 /* Calculadora riesgo abortoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Calculadora riesgo abortoTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7BF8ED452E3B2D5C00AD00A3 /* Calculadora riesgo abortoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Calculadora riesgo abortoUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		7BF8ED4D2E3B2D5C00AD00A3 /* Exceptions for "Calculadora riesgo aborto" folder in "Calculadora riesgo aborto" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 7BF8ED292E3B2D5A00AD00A3 /* Calculadora riesgo aborto */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		7BF8ED2C2E3B2D5A00AD00A3 /* Calculadora riesgo aborto */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7BF8ED4D2E3B2D5C00AD00A3 /* Exceptions for "Calculadora riesgo aborto" folder in "Calculadora riesgo aborto" target */,
+			);
+			path = "Calculadora riesgo aborto";
+			sourceTree = "<group>";
+		};
+		7BF8ED3E2E3B2D5C00AD00A3 /* Calculadora riesgo abortoTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Calculadora riesgo abortoTests";
+			sourceTree = "<group>";
+		};
+		7BF8ED482E3B2D5C00AD00A3 /* Calculadora riesgo abortoUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Calculadora riesgo abortoUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7BF8ED272E3B2D5A00AD00A3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7BF8ED9F2E3DEAF200AD00A3 /* FacebookCore in Frameworks */,
+				7BF8ED8A2E3D028E00AD00A3 /* GoogleSignIn in Frameworks */,
+				7BF8EDA32E3DEAF200AD00A3 /* FacebookLogin in Frameworks */,
+				7BF8ED8C2E3D028E00AD00A3 /* GoogleSignInSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7BF8ED382E3B2D5C00AD00A3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7BF8ED422E3B2D5C00AD00A3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7BF8ED212E3B2D5A00AD00A3 = {
+			isa = PBXGroup;
+			children = (
+				7BF8ED2C2E3B2D5A00AD00A3 /* Calculadora riesgo aborto */,
+				7BF8ED3E2E3B2D5C00AD00A3 /* Calculadora riesgo abortoTests */,
+				7BF8ED482E3B2D5C00AD00A3 /* Calculadora riesgo abortoUITests */,
+				7BF8ED2B2E3B2D5A00AD00A3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7BF8ED2B2E3B2D5A00AD00A3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7BF8ED2A2E3B2D5A00AD00A3 /* Calculadora riesgo aborto.app */,
+				7BF8ED3B2E3B2D5C00AD00A3 /* Calculadora riesgo abortoTests.xctest */,
+				7BF8ED452E3B2D5C00AD00A3 /* Calculadora riesgo abortoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7BF8ED292E3B2D5A00AD00A3 /* Calculadora riesgo aborto */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7BF8ED4E2E3B2D5C00AD00A3 /* Build configuration list for PBXNativeTarget "Calculadora riesgo aborto" */;
+			buildPhases = (
+				7BF8ED262E3B2D5A00AD00A3 /* Sources */,
+				7BF8ED272E3B2D5A00AD00A3 /* Frameworks */,
+				7BF8ED282E3B2D5A00AD00A3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7BF8ED2C2E3B2D5A00AD00A3 /* Calculadora riesgo aborto */,
+			);
+			name = "Calculadora riesgo aborto";
+			packageProductDependencies = (
+				7BF8ED892E3D028E00AD00A3 /* GoogleSignIn */,
+				7BF8ED8B2E3D028E00AD00A3 /* GoogleSignInSwift */,
+				7BF8ED9E2E3DEAF200AD00A3 /* FacebookCore */,
+				7BF8EDA22E3DEAF200AD00A3 /* FacebookLogin */,
+			);
+			productName = "Calculadora riesgo aborto";
+			productReference = 7BF8ED2A2E3B2D5A00AD00A3 /* Calculadora riesgo aborto.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7BF8ED3A2E3B2D5C00AD00A3 /* Calculadora riesgo abortoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7BF8ED532E3B2D5C00AD00A3 /* Build configuration list for PBXNativeTarget "Calculadora riesgo abortoTests" */;
+			buildPhases = (
+				7BF8ED372E3B2D5C00AD00A3 /* Sources */,
+				7BF8ED382E3B2D5C00AD00A3 /* Frameworks */,
+				7BF8ED392E3B2D5C00AD00A3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7BF8ED3D2E3B2D5C00AD00A3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7BF8ED3E2E3B2D5C00AD00A3 /* Calculadora riesgo abortoTests */,
+			);
+			name = "Calculadora riesgo abortoTests";
+			packageProductDependencies = (
+			);
+			productName = "Calculadora riesgo abortoTests";
+			productReference = 7BF8ED3B2E3B2D5C00AD00A3 /* Calculadora riesgo abortoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		7BF8ED442E3B2D5C00AD00A3 /* Calculadora riesgo abortoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7BF8ED562E3B2D5C00AD00A3 /* Build configuration list for PBXNativeTarget "Calculadora riesgo abortoUITests" */;
+			buildPhases = (
+				7BF8ED412E3B2D5C00AD00A3 /* Sources */,
+				7BF8ED422E3B2D5C00AD00A3 /* Frameworks */,
+				7BF8ED432E3B2D5C00AD00A3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7BF8ED472E3B2D5C00AD00A3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7BF8ED482E3B2D5C00AD00A3 /* Calculadora riesgo abortoUITests */,
+			);
+			name = "Calculadora riesgo abortoUITests";
+			packageProductDependencies = (
+			);
+			productName = "Calculadora riesgo abortoUITests";
+			productReference = 7BF8ED452E3B2D5C00AD00A3 /* Calculadora riesgo abortoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7BF8ED222E3B2D5A00AD00A3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					7BF8ED292E3B2D5A00AD00A3 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					7BF8ED3A2E3B2D5C00AD00A3 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 7BF8ED292E3B2D5A00AD00A3;
+					};
+					7BF8ED442E3B2D5C00AD00A3 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 7BF8ED292E3B2D5A00AD00A3;
+					};
+				};
+			};
+			buildConfigurationList = 7BF8ED252E3B2D5A00AD00A3 /* Build configuration list for PBXProject "Calculadora riesgo aborto" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7BF8ED212E3B2D5A00AD00A3;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7BF8ED882E3D028E00AD00A3 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				7BF8ED992E3DEAF100AD00A3 /* XCLocalSwiftPackageReference "../../../../Documents/GitHub/facebook-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7BF8ED2B2E3B2D5A00AD00A3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7BF8ED292E3B2D5A00AD00A3 /* Calculadora riesgo aborto */,
+				7BF8ED3A2E3B2D5C00AD00A3 /* Calculadora riesgo abortoTests */,
+				7BF8ED442E3B2D5C00AD00A3 /* Calculadora riesgo abortoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7BF8ED282E3B2D5A00AD00A3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7BF8ED392E3B2D5C00AD00A3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7BF8ED432E3B2D5C00AD00A3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7BF8ED262E3B2D5A00AD00A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7BF8ED372E3B2D5C00AD00A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7BF8ED412E3B2D5C00AD00A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7BF8ED3D2E3B2D5C00AD00A3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7BF8ED292E3B2D5A00AD00A3 /* Calculadora riesgo aborto */;
+			targetProxy = 7BF8ED3C2E3B2D5C00AD00A3 /* PBXContainerItemProxy */;
+		};
+		7BF8ED472E3B2D5C00AD00A3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7BF8ED292E3B2D5A00AD00A3 /* Calculadora riesgo aborto */;
+			targetProxy = 7BF8ED462E3B2D5C00AD00A3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7BF8ED4F2E3B2D5C00AD00A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Calculadora riesgo aborto/Calculadora_riesgo_aborto.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YU8L44V647;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Calculadora riesgo aborto/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Dr-Jorge-Vasquez.Calculadora-riesgo-aborto";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7BF8ED502E3B2D5C00AD00A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Calculadora riesgo aborto/Calculadora_riesgo_aborto.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YU8L44V647;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Calculadora riesgo aborto/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Dr-Jorge-Vasquez.Calculadora-riesgo-aborto";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7BF8ED512E3B2D5C00AD00A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7BF8ED522E3B2D5C00AD00A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7BF8ED542E3B2D5C00AD00A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YU8L44V647;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Dr-Jorge-Vasquez.Calculadora-riesgo-abortoTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Calculadora riesgo aborto.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Calculadora riesgo aborto";
+			};
+			name = Debug;
+		};
+		7BF8ED552E3B2D5C00AD00A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YU8L44V647;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Dr-Jorge-Vasquez.Calculadora-riesgo-abortoTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Calculadora riesgo aborto.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Calculadora riesgo aborto";
+			};
+			name = Release;
+		};
+		7BF8ED572E3B2D5C00AD00A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YU8L44V647;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Dr-Jorge-Vasquez.Calculadora-riesgo-abortoUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Calculadora riesgo aborto";
+			};
+			name = Debug;
+		};
+		7BF8ED582E3B2D5C00AD00A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YU8L44V647;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Dr-Jorge-Vasquez.Calculadora-riesgo-abortoUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Calculadora riesgo aborto";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7BF8ED252E3B2D5A00AD00A3 /* Build configuration list for PBXProject "Calculadora riesgo aborto" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7BF8ED512E3B2D5C00AD00A3 /* Debug */,
+				7BF8ED522E3B2D5C00AD00A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7BF8ED4E2E3B2D5C00AD00A3 /* Build configuration list for PBXNativeTarget "Calculadora riesgo aborto" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7BF8ED4F2E3B2D5C00AD00A3 /* Debug */,
+				7BF8ED502E3B2D5C00AD00A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7BF8ED532E3B2D5C00AD00A3 /* Build configuration list for PBXNativeTarget "Calculadora riesgo abortoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7BF8ED542E3B2D5C00AD00A3 /* Debug */,
+				7BF8ED552E3B2D5C00AD00A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7BF8ED562E3B2D5C00AD00A3 /* Build configuration list for PBXNativeTarget "Calculadora riesgo abortoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7BF8ED572E3B2D5C00AD00A3 /* Debug */,
+				7BF8ED582E3B2D5C00AD00A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		7BF8ED992E3DEAF100AD00A3 /* XCLocalSwiftPackageReference "../../../../Documents/GitHub/facebook-ios-sdk" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../../../../Documents/GitHub/facebook-ios-sdk";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7BF8ED882E3D028E00AD00A3 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7BF8ED892E3D028E00AD00A3 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7BF8ED882E3D028E00AD00A3 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		7BF8ED8B2E3D028E00AD00A3 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7BF8ED882E3D028E00AD00A3 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		7BF8ED9E2E3DEAF200AD00A3 /* FacebookCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FacebookCore;
+		};
+		7BF8EDA22E3DEAF200AD00A3 /* FacebookLogin */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FacebookLogin;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7BF8ED222E3B2D5A00AD00A3 /* Project object */;
+}
